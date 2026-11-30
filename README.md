@@ -1,7 +1,7 @@
-[![Xon333. I build deterministic systems for AI agents. Yoru in a charcoal terminal frame.](assets/profile.png)](https://github.com/Xon333/t3oxide)
+![~/xon333 terminal. $ cat profile prints Xon333 beside Yoru ASCII art.](assets/profile.png)
 
-Most of my work is private. I build deterministic AI foundations, Rat Stack in Rust, ChatGPT–T3 integrations, and Lua automations in Hammerspoon.
+I build Rust tools for agent workflows. Rat Stack helps agents save drafts, record actions, and recover interrupted work.
 
-**[t3oxide](https://github.com/Xon333/t3oxide)** · A native terminal workspace for T3 Code.
+I also build integrations between ChatGPT and T3 Code and automate macOS with Lua and Hammerspoon.
 
-<sub>[Yoru text art source](https://emojicombos.com/yoru)</sub>
+<sub>Yoru ASCII art · [source](https://emojicombos.com/yoru)</sub>
